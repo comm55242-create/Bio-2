@@ -1,0 +1,9 @@
+logs/
+Mounts/
+cv_exports/
+_archive/
+__pycache__/
+*.csv
+*.txt
+*.log
+.pipeline.lock
